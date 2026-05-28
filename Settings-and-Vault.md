@@ -117,10 +117,17 @@ Click **Open Data Folder** to see exactly where PhDFlow stores its files on your
 
 ## Updates
 
-PhDFlow checks for updates automatically in the background.
+PhDFlow checks for updates automatically a few seconds after launch.
 
-- A red dot appears on the **Updates** tab of the login screen when an update is ready
-- Click **↻ Restart & Install Now** to apply a downloaded update immediately
+1. On the login screen, click the **🔄 Updates** tab to see update status
+2. The tab shows your installed version and the current check result:
+   - **Up to date** — you have the latest version
+   - **Downloading X%** — a new version is downloading in the background
+   - **Ready to install** — click **↻ Restart & Install Now** to apply
+   - **Error** — the error message is shown; check your internet connection
+3. Click **🔄 Check Again** at any time to force a fresh check
+
+A red dot on the Updates tab means a new version is ready to install.
 
 ---
 
