@@ -11,7 +11,7 @@
 | [[Dashboard]] | At-a-glance overview of your research life |
 | [[Projects]] | Track research projects, milestones, and progress |
 | [[Paper-Library]] | Manage your reading list and PDFs |
-| [[Grant-Writing]] | Track grants, deadlines, and budgets |
+| [[Grant-Scan]] | Discover 58+ funding opportunities, scan by region and field, track applications |
 | [[Literature-Feed]] | Follow RSS feeds and arXiv topics |
 | [[Notes]] | Quick markdown notes with tag organization |
 | [[Whiteboard]] | Freehand drawing and idea sketching |
