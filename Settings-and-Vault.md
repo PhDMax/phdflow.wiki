@@ -1,45 +1,146 @@
 # Settings, Vault & Personalization
 
-Configure PhDFlow to match your workflow — lock it with a password, store sensitive credentials securely, and customize the look.
+Configure PhDFlow to match your workflow. Settings are organised into seven tabs.
 
 ---
 
-## App Lock
+## 👤 Profile
 
-Password-protect PhDFlow so only you can open it.
+Your research identity and progress overview.
 
-### Setting up a password
-
-1. Go to **Settings → App Lock**
-2. Enter a new password (minimum 8 characters)
-3. Enter your name (shown on the lock screen)
-4. Click **Enable App Lock**
-
-### Changing your password
-
-1. Go to **Settings → App Lock**
-2. Click **Change Password**
-3. Enter your current password, then the new one
-
-### Removing the lock
-
-1. Go to **Settings → App Lock**
-2. Click **Disable App Lock** and confirm with your current password
+- **Research Identity** — full name, preferred name, research field, sub-discipline, institution, department, supervisor, co-supervisor
+- **Dates & Academic IDs** — PhD start and expected submission dates, ORCID iD, Researcher ID / Scopus ID, email, personal website
+- **PhD Progress** — shows how far through your PhD you are based on the dates above
+- **Library stats** — quick counts of your papers, notes, and projects
 
 ---
 
-## Secure Vault (3FA)
+## 🔧 App
 
-The Vault stores sensitive data (API keys, passwords, tokens) encrypted on your device, protected by three authentication factors.
+General application settings.
+
+### Appearance
+Choose **☀️ Light** or **🌙 Dark** mode. Your choice is saved immediately.
+
+### Dark Mode Schedule
+Auto-switch between light and dark at set times each day.
+
+1. Enable the checkbox
+2. Set the times for switching to light and dark
+3. Click **Save Schedule**
+
+### Calendar Preferences
+Toggle **ISO week numbers** on or off (shows W1–W53 in the month view).
+
+### Literature Feed Topics
+Add, edit, or remove the research topics used by [[Literature-Feed]] to search arXiv and OpenAlex. Changes here are reflected in the feed immediately after you click **Save Topics**.
+
+### AI Engine (Odysseus)
+Configure and control the built-in local AI engine. You can set the model path, toggle auto-start, start or stop the engine manually, and test the connection. The status dot in the bottom-left of the sidebar reflects the engine state.
+
+### App Password
+Change the password used to unlock PhDFlow at startup. Enter your current password and a new one (minimum 8 characters).
+
+---
+
+## 🎨 Personalize
+
+### Accent Colour
+Six colour themes: **Indigo** (default), **Violet**, **Teal**, **Rose**, **Amber**, **Emerald**. The UI updates instantly.
+
+### Font Family
+Four options:
+
+| Style | Description |
+|-------|-------------|
+| System | Segoe UI — default Windows typeface |
+| Serif | Georgia — traditional academic look |
+| Monospace | Cascadia Code — technical / code-oriented |
+| Rounded | Trebuchet MS — friendlier feel |
+
+### Page Style
+Controls the writing area background in document-heavy views (plain, ruled, dot grid, etc.).
+
+### Dashboard Background
+Choose a preset background image (Mountains, Forest, Library, Study Desk, Space, Abstract), upload your own photo, or clear the background for a plain white header.
+
+### Dashboard Widgets
+Toggle individual widgets on or off. Drag them in the Dashboard to reorder.
+
+---
+
+## 🩺 Diagnostics
+
+Test connectivity to external services PhDFlow uses.
+
+### API Connections
+Ping each service and measure latency:
+
+| Service | Used for |
+|---------|---------|
+| arXiv | Paper preprint search (Literature Feed) |
+| OpenAlex | Scholar graph & papers (Literature Feed) |
+| Semantic Scholar | Author search (Discover) |
+| CrossRef | Citation metadata & DOI lookup (Citations tool) |
+
+Click **Test** on individual rows or **Test All** to run all checks at once.
+
+### SMTP (Vault Email OTP)
+Configure the email connection used by the Vault's third authentication factor. Supports any SMTP provider; Gmail requires an App Password.
+
+### App Info
+Shows current version, data folder location, and platform.
+
+---
+
+## 💾 Backup
+
+### Scheduled Auto-Backup
+Enable daily or weekly automatic backups. Backups are saved as `.json` files in the PhDFlow data folder. Click **Run Now** to force an immediate backup.
+
+### Export Backup
+Save a full `.phdflow` backup file to any location.
+
+1. Go to **Settings → Backup**
+2. Click **Export** and choose a save location
+
+### Restore from Backup
+
+1. Go to **Settings → Backup**
+2. Click **Import** and select a `.phdflow` or `.json` file
+3. Confirm — existing data is replaced with the backup
+
+> Click **Open Data Folder** in Diagnostics to browse your local data files directly.
+
+---
+
+## 🤝 Share & Sync
+
+Three options for sharing or syncing your workspace.
+
+### Bundle
+Package your entire workspace into a single `.phdflow` file and share it. On the receiving end, import the bundle — data is merged with the existing workspace (newer entries win).
+
+### Folder Sync
+Keep PhDFlow in sync with a shared folder (e.g. Dropbox, OneDrive, a network drive). Configure the sync folder path, then PhDFlow writes changes there automatically.
+
+### Local Network
+Discover other PhDFlow instances on your local Wi-Fi and send or receive workspace bundles directly — no internet or cloud service required.
+
+---
+
+## 🔐 Vault
+
+Store sensitive data (API keys, passwords, tokens) encrypted on your device, protected by three authentication factors.
 
 ### Setting up the Vault
 
 1. Go to **Settings → Vault**
 2. Click **Set Up Vault**
 3. Complete the three-factor setup:
-   - **Factor 1** — Master password (choose one separate from your app lock)
+   - **Factor 1** — Master password (minimum 12 characters; separate from your app password)
    - **Factor 2** — TOTP authenticator code (scan the QR code with Google Authenticator, Authy, etc.)
-   - **Factor 3** — Email confirmation (a code is sent to your registered email)
+   - **Factor 3** — Email OTP (requires SMTP configured in Diagnostics)
 4. Store your recovery codes somewhere safe
 
 ### Opening the Vault
@@ -54,80 +155,10 @@ Each session you must re-authenticate all three factors:
 
 1. Unlock the Vault
 2. Click **+ New Entry**
-3. Fill in label, username, password/secret, and notes
+3. Fill in label, username, secret/password, and notes
 4. Click **Save** — the entry is encrypted immediately
 
 > The Vault auto-locks after 15 minutes of inactivity or when the app is closed.
-
----
-
-## Personalization
-
-### Accent colour
-
-1. Go to **Settings → Personalize**
-2. Under **Accent Colour**, click any colour swatch
-3. The UI updates instantly
-
-Available colours: Indigo (default), Violet, Teal, Rose, Amber, Emerald
-
-### Font family
-
-1. Go to **Settings → Personalize**
-2. Under **Font**, click a style card
-3. The font changes everywhere in the app immediately
-
-Available fonts: System (default), Serif, Monospace, Rounded
-
-### Dashboard widgets
-
-1. Go to **Settings → Personalize**
-2. Under **Dashboard Widgets**, toggle each section on or off
-3. Changes reflect immediately on the [[Dashboard]]
-
----
-
-## APIs & Feeds
-
-Configure external data sources used by [[Literature-Feed]] and [[Discover]]:
-
-1. Go to **Settings → APIs & Feeds**
-2. Add RSS feed URLs
-3. Add arXiv topic keywords
-4. Test connectivity with the **Test** button
-
----
-
-## Data Backup & Restore
-
-### Export all data
-
-1. Go to **Settings → Data**
-2. Click **Export** — saves a `.phdflow` backup file to your chosen location
-
-### Import / restore
-
-1. Go to **Settings → Data**
-2. Click **Import** — select a `.phdflow` file
-3. Confirm — existing data is replaced with the backup
-
-Click **Open Data Folder** to see exactly where PhDFlow stores its files on your machine.
-
----
-
-## Updates
-
-PhDFlow checks for updates automatically a few seconds after launch.
-
-1. On the login screen, click the **🔄 Updates** tab to see update status
-2. The tab shows your installed version and the current check result:
-   - **Up to date** — you have the latest version
-   - **Downloading X%** — a new version is downloading in the background
-   - **Ready to install** — click **↻ Restart & Install Now** to apply
-   - **Error** — the error message is shown; check your internet connection
-3. Click **🔄 Check Again** at any time to force a fresh check
-
-A red dot on the Updates tab means a new version is ready to install.
 
 ---
 

@@ -1,6 +1,6 @@
 # Projects
 
-Track your research projects from idea to completion — with milestones, status labels, and notes.
+Track your research projects from idea to completion — with work threads, status labels, and progress tracking.
 
 ## Getting started
 
@@ -9,18 +9,41 @@ Track your research projects from idea to completion — with milestones, status
 3. Fill in:
    - **Title** — a short name for the project
    - **Description** — what the project is about
-   - **Status** — Active / On Hold / Completed
+   - **Status** — Planning / Active / On Hold / Completed / Archived
    - **Start date** and **Target end date** (optional)
 4. Click **Save**
 
-## Adding milestones
+## Work Threads
 
-Milestones break a project into trackable chunks:
+Threads break a project into trackable work streams. Each thread has a status, and the project's progress bar is calculated from thread completion automatically.
 
 1. Open a project by clicking its card
-2. Click **+ Add Milestone**
-3. Give it a name and optional due date
-4. Check it off when done — progress updates automatically
+2. Click **+ Add thread**
+3. Give it a name
+4. Update its status as work progresses
+
+### Thread statuses
+
+| Status | Meaning |
+|--------|---------|
+| Active | Work in progress |
+| Waiting | Blocked on something external |
+| Blocked | Cannot proceed — escalation needed |
+| Done | Completed |
+
+The project card shows a summary (e.g. `2/5 threads done`) and highlights blocked threads in red as a warning.
+
+## Project statuses
+
+| Status | Use for |
+|--------|---------|
+| Planning | Early scoping, not started |
+| Active | Currently working on it |
+| On Hold | Paused temporarily |
+| Completed | Finished |
+| Archived | Closed, kept for reference |
+
+Active and Planning projects appear on the [[Dashboard]]. Archived projects are hidden from the default view.
 
 ## Managing projects
 
@@ -29,13 +52,13 @@ Milestones break a project into trackable chunks:
 | Edit a project | Click the pencil icon on the project card |
 | Change status | Edit the project and pick a new status |
 | Delete a project | Click the trash icon (confirmation required) |
-| Archive / complete | Set status to **Completed** |
+| Link papers / notes / boards | Set the Project field from within each item |
 
 ## Tips
 
-- Active projects appear on the Dashboard
-- Use the **Description** field to keep a mini research diary for each project
-- Milestones with past due dates are highlighted automatically
+- Link papers, notes, and whiteboard boards to a project — they appear in [[Pipeline]] as a unified research thread
+- Use the **Description** field as a mini research diary for each project
+- Blocked threads appear as a prominent red warning on the project card — keep them short-lived
 
 ---
 

@@ -15,24 +15,34 @@ Your personal academic reading list — store PDFs, add metadata, and track what
    - **Notes** — your own comments or highlights
 4. Click **Save**
 
-## Importing a PDF
+## Importing PDFs
 
-1. Click **Import PDF** on any paper entry
-2. Select a PDF from your computer
-3. PhDFlow stores a reference to it — open it at any time with one click
+Click **Import ▾ → Import PDF(s)** to select one or more PDFs. You can also **drag and drop** PDFs directly onto the library view.
 
 ## Importing citations
 
-Bulk-import papers from a `.bib` (BibTeX) file:
+Several import routes are available:
 
-1. Click **Import .bib** (top of the Library view)
-2. Select your `.bib` file
-3. All entries are imported; review and edit as needed
+| Method | How |
+|--------|-----|
+| **.bib (BibTeX)** | Click **Import ▾ → Import .bib** and select your file |
+| **.ris** | Click **Import ▾ → Import .bib** — RIS files are also accepted |
+| **DOI** | Paste a DOI into the search bar at the top and press Enter |
+| **Drag & drop** | Drag a `.bib` or `.ris` file from Explorer onto the library view |
+| **Watch file** | Click **Import ▾ → Watch .bib/.ris file** to sync with your reference manager automatically |
+
+## Exporting citations
+
+Click **Export ▾** to export your library:
+
+- **Export all as .bib** — full BibTeX export
+- **Export all as .ris** — RIS format for Zotero, Mendeley, etc.
+- **Export filtered as .bib / .ris** — exports only the currently visible papers
 
 ## Searching and filtering
 
-- Use the **search bar** at the top to filter by title, author, or tag
-- Click a tag chip to filter to all papers with that tag
+- Use the **search bar** to filter by title, author, abstract, notes, or keywords
+- Filter by **project**, **status**, **tag**, or **collection** using the dropdowns
 - Sort by **date added**, **year**, or **title** using the sort dropdown
 
 ## PDF tools
@@ -53,4 +63,4 @@ PhDFlow includes built-in PDF utilities accessible via **[[Utilities]]**:
 
 ---
 
-← [[Projects]] | Next: [[Grant-Writing]] →
+← [[Projects]] | Next: [[Grant-Scan]] →

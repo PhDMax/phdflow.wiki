@@ -1,6 +1,6 @@
 # Calendar
 
-Track conferences, submission deadlines, meetings, and personal milestones — with optional sync from external calendars.
+Track conferences, submission deadlines, meetings, and personal milestones — with live sync from external calendars.
 
 ## Getting started
 
@@ -16,6 +16,7 @@ Track conferences, submission deadlines, meetings, and personal milestones — w
    - **Date** — start date (and end date for multi-day events)
    - **Time** — optional
    - **Type** — Conference / Deadline / Meeting / Personal / Other
+   - **Recurrence** — once, weekdays, weekly, biweekly, monthly, or yearly
    - **Notes** — location, link, agenda
 3. Click **Save**
 
@@ -29,27 +30,39 @@ Track conferences, submission deadlines, meetings, and personal milestones — w
 | Personal | Purple | Holidays, appointments |
 | Other | Grey | Everything else |
 
-## Importing from ICS
+## Views
 
-Sync events from Google Calendar, Outlook, or any calendar service:
+Switch between three views using the buttons in the top-right:
 
-1. Go to **Settings → Calendar**
-2. Paste an **ICS URL** (most calendar apps provide this under "Share" or "Export")
-3. Click **Sync** — events import into the Calendar view
+| View | Shows |
+|------|-------|
+| Month | Full month grid |
+| Week | 7-day week with time slots |
+| Agenda | Scrollable list of upcoming events |
 
-For a one-off import, export an `.ics` file from your calendar app and use **Import ICS** in the Calendar view.
+Use **← →** arrows to move between months or weeks. Click **Today** to return to the current date.
 
-## Navigating
+## Calendar sync (ICS / iCal)
 
-- Use **← →** arrows to move between months
-- Click **Today** to jump back to the current date
-- Switch between **Month**, **Week**, and **List** views using the view buttons (top-right)
+Connect an external calendar via its iCal subscription URL. Events sync automatically and appear alongside your manually added events.
+
+**Supported sources:** Google Calendar, Outlook / Office 365, Apple iCloud, Yahoo Calendar, Nextcloud, or any service that provides an `.ics` subscription link.
+
+### Adding a calendar feed
+
+1. Click **+ Add Feed** (in the calendar header or sidebar)
+2. Select your calendar service (instructions for each provider are shown in-app)
+3. Paste the **ICS / iCal URL**
+4. Click **Save & Sync** — events import immediately
+
+Each feed appears as a separate entry; click **Sync** on any feed to refresh it manually.
 
 ## Tips
 
-- Add conference paper deadlines as **Deadline** events well in advance: submission date, camera-ready date, registration deadline
+- Add conference submission deadlines as **Deadline** events with the camera-ready and registration dates too
 - Upcoming events for the next 7 days appear automatically on the [[Dashboard]]
-- Use the **Notes** field to store paper submission links or meeting agenda points
+- Use **Recurrence** for weekly supervisor meetings so you only add them once
+- The Agenda view is the fastest way to scan what's coming up over the next few weeks
 
 ---
 

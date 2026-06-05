@@ -9,18 +9,19 @@
 | Tool | What it does |
 |------|-------------|
 | [[Dashboard]] | At-a-glance overview of your research life |
-| [[Projects]] | Track research projects, milestones, and progress |
-| [[Paper-Library]] | Manage your reading list and PDFs |
-| [[Grant-Scan]] | Discover 58+ funding opportunities, scan by region and field, track applications |
-| [[Literature-Feed]] | Follow RSS feeds and arXiv topics |
-| [[Notes]] | Quick markdown notes with tag organization |
+| [[Pipeline]] | See all papers, notes, and boards linked to each project |
 | [[Writing-Assistant]] | Academic writing workspace with templates for 9 document types, sentence starters, and writing aids |
+| [[Projects]] | Track research projects, milestones, and progress |
+| [[Notes]] | Quick markdown notes with tag organization |
 | [[Whiteboard]] | Freehand drawing and idea sketching |
-| [[Utilities]] | PDF tools, unit converter, and more |
-| [[Discover]] | Search researchers and papers by topic |
-| [[Contacts]] | Academic contact book |
+| [[Paper-Library]] | Manage your reading list and PDFs |
 | [[Calendar]] | Conference deadlines, meetings, and events |
 | [[To-Do-List]] | Focused task management |
+| [[Contacts]] | Academic contact book |
+| [[Utilities]] | PDF Tools, Citations (word count + DOI formatter), Unit Converter, R Assistant |
+| [[Literature-Feed]] | Daily paper feed from arXiv and OpenAlex |
+| [[Grant-Scan]] | Discover 58+ funding opportunities, scan by region and field, track applications |
+| [[Discover]] | Search researchers and papers by topic |
 | [[Settings-and-Vault]] | App preferences, security vault, personalization |
 
 ---

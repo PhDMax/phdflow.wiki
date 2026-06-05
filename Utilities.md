@@ -1,64 +1,95 @@
-# Utilities
+# Tools
 
-A collection of practical tools for everyday research tasks — PDF manipulation, unit conversion, and more.
+Four focused utilities for everyday research tasks. Each tool has a **History sidebar** on the left that saves previous sessions — click any entry to reload it. The search bar in the history sidebar accepts plain text or an AI query (requires Odysseus).
+
+---
 
 ## PDF Tools
 
-All PDF tools work fully offline. The original file is never modified — output is always saved as a new file.
+All PDF operations work fully offline. The original file is never modified — output is always saved as a new file.
 
-### Merge PDFs
-Combine multiple PDFs into a single file.
+### Merge
+Combine multiple PDFs into a single file. Click **Select PDFs & Merge…**, choose your files in order, and save.
 
-1. Click **PDF Tools → Merge**
-2. Click **Add Files** and select your PDFs
-3. Drag to reorder if needed
-4. Click **Merge** and choose a save location
+### Split
+Divide a PDF into separate files by page ranges (e.g. `1-3, 4-7, 8-end`). Each range becomes its own PDF.
 
-### Split PDF
-Extract a page range from a PDF.
-
-1. Click **PDF Tools → Split**
-2. Select the source PDF
-3. Enter the page range (e.g. `1-5` or `3,7,9`)
-4. Click **Split** and save
-
-### Rotate Pages
-Fix scanned documents with the wrong orientation.
-
-1. Click **PDF Tools → Rotate**
-2. Select the PDF and choose rotation (90°, 180°, 270°)
-3. Apply to all pages or specific ones
+### Extract
+Save specific pages to a single new PDF (e.g. `2, 5, 8-11`). Unlike Split, all extracted pages go into one output file.
 
 ### Remove Pages
-Delete unwanted pages from a PDF.
+Delete specific pages from a PDF (e.g. `3, 7, 12-15`). The result is saved as a new file.
 
-1. Click **PDF Tools → Remove Pages**
-2. Specify page numbers to remove (e.g. `2,5,8-10`)
-3. Save the result
+### Rotate
+Rotate all pages clockwise by 90°, 180°, or 270°. Useful for fixing scanned documents.
 
-### Add Page Numbers
-Stamp page numbers onto a PDF.
+### Page Numbers
+Stamp page numbers onto every page. Choose position, starting number, and font size.
 
-1. Click **PDF Tools → Page Numbers**
-2. Choose position (bottom-center, top-right, etc.)
-3. Set starting number and font size
-4. Click **Apply**
+---
 
-### Export to PDF
-Convert a Note or text content to a PDF directly from the [[Notes]] view:
+## Citations
 
-1. Open a note
-2. Click **Export → PDF**
+Two tools in one view: a word counter and a citation formatter.
+
+### Word Counter
+
+Paste any text to get an instant breakdown:
+
+| Stat | What it counts |
+|------|---------------|
+| Words | Total word count |
+| Characters | Character count including spaces |
+| Sentences | Approximate sentence count |
+| Paragraphs | Paragraph count |
+| Reading time | Estimated at 200 words/minute |
+| Unique words | Vocabulary size |
+
+Click **Copy stats** to copy all figures to the clipboard.
+
+### Citation Formatter
+
+Look up any paper by DOI and format the citation instantly:
+
+1. Paste a DOI (e.g. `10.1038/s41586-023-06792-0`) into the input field
+2. Click **Look up** — title and authors appear
+3. Choose a citation style: **APA 7th**, **Vancouver**, **Harvard**, or **BibTeX**
+4. Click **Copy ✓** to copy the formatted citation
+
+The formatted citation updates immediately when you switch style.
 
 ---
 
 ## Unit Converter
 
-Quickly convert between common scientific units.
+Convert between common scientific units across multiple categories.
 
-1. Click **Utilities → Unit Converter**
-2. Select a category (Length, Mass, Temperature, Pressure, etc.)
-3. Type a value in any field — all other units update instantly
+1. Select a **category** from the dropdown (Length, Mass, Temperature, Pressure, Volume, etc.)
+2. Type a value in any field — all other units update instantly
+3. Previous conversions are saved in the History sidebar
+
+---
+
+## R Assistant
+
+A guided wizard that recommends the right statistical test for your data and provides complete, ready-to-run R code.
+
+### How it works
+
+1. Answer a sequence of questions about your data and research question
+2. The assistant narrows down to the appropriate test
+3. A full R code snippet appears — copy and paste it into RStudio or any R environment
+
+### Supported analyses
+
+| Category | Tests available |
+|----------|----------------|
+| Compare groups | One-sample t-test, Welch's t-test, Paired t-test, Mann-Whitney U, Kruskal-Wallis, One-way ANOVA, Two-way ANOVA, Repeated-measures ANOVA |
+| Relationships | Pearson correlation, Spearman correlation, Linear regression, Logistic regression, Poisson regression, Multiple regression |
+| Categorical | Chi-squared test of independence, Chi-squared goodness of fit, Fisher's exact test, Cohen's Kappa |
+| Other | Shapiro-Wilk normality test, Cox proportional hazards (survival), PCA (dimensionality reduction), Linear mixed-effects model (lme4) |
+
+Each result includes the R code with placeholder comments, normality checks where appropriate, and effect size calculations.
 
 ---
 

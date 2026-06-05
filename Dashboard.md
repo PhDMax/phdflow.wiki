@@ -27,7 +27,7 @@ You can choose which sections appear:
 ## Tips
 
 - The Dashboard refreshes automatically when you switch back to it
-- Grant deadlines are highlighted in red when due within 14 days
+- Grant deadlines within 14 days are highlighted in amber; past deadlines in red
 - Click any item to jump directly to its detail in the relevant tool
 
 ---
