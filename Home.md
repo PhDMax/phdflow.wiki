@@ -14,6 +14,7 @@
 | [[Grant-Scan]] | Discover 58+ funding opportunities, scan by region and field, track applications |
 | [[Literature-Feed]] | Follow RSS feeds and arXiv topics |
 | [[Notes]] | Quick markdown notes with tag organization |
+| [[Writing-Assistant]] | Academic writing workspace with templates for 9 document types, sentence starters, and writing aids |
 | [[Whiteboard]] | Freehand drawing and idea sketching |
 | [[Utilities]] | PDF tools, unit converter, and more |
 | [[Discover]] | Search researchers and papers by topic |

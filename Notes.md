@@ -48,4 +48,4 @@ Use the **search bar** at the top to find notes by title, body text, or tag.
 
 ---
 
-← [[Literature-Feed]] | Next: [[Whiteboard]] →
+← [[Literature-Feed]] | Next: [[Writing-Assistant]] →

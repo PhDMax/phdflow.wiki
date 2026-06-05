@@ -114,4 +114,4 @@ Click **PNG** in the toolbar to export the current board as a PNG image with a w
 
 ---
 
-← [[Notes]] | Next: [[Utilities]] →
+← [[Writing-Assistant]] | Next: [[Utilities]] →
