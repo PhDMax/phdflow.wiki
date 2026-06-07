@@ -45,12 +45,28 @@ Click **Export ▾** to export your library:
 - Filter by **project**, **status**, **tag**, or **collection** using the dropdowns
 - Sort by **date added**, **year**, or **title** using the sort dropdown
 
+## Attaching and reading PDFs
+
+Every paper entry can have a PDF attached. Open the paper detail (click any card) to access PDF options.
+
+### Attaching a local PDF
+Click **📎 Attach local PDF** to pick a file from your computer. The file stays in its original location — PhDFlow just links to it.
+
+### Finding an open-access PDF
+If the paper has a DOI, click **🔍 Find open-access PDF**. PhDFlow queries Unpaywall, downloads the PDF silently, and attaches it automatically. No browser needed.
+
+### Reading with annotations
+Once a PDF is attached, click **📖 Read & Annotate** to open the built-in reader. All your highlights, underlinings, and notes are saved per paper and restored every time you open it.
+
+To remove a PDF link, click the **✕** next to the filename in the paper detail.
+
 ## PDF tools
 
 PhDFlow includes built-in PDF utilities accessible via **[[Utilities]]**:
 
 - Merge multiple PDFs into one
 - Split a PDF by page range
+- Extract specific pages
 - Rotate pages
 - Add page numbers
 - Remove pages
@@ -58,6 +74,7 @@ PhDFlow includes built-in PDF utilities accessible via **[[Utilities]]**:
 ## Tips
 
 - Add a `to-read` tag to build your reading queue
+- Use **🔍 Find open-access PDF** before reaching for Sci-Hub — Unpaywall covers most published OA papers automatically
 - The **Notes** field supports plain text — use it for brief summaries or key quotes
 - Papers appear on the Dashboard under "Recent Papers"
 
