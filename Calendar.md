@@ -24,11 +24,22 @@ Track conferences, submission deadlines, meetings, and personal milestones — w
 
 | Type | Colour | Use for |
 |------|--------|---------|
-| Conference | Blue | Events you're attending or presenting at |
-| Deadline | Red | Submission and funding deadlines |
-| Meeting | Green | Supervisor meetings, seminars |
-| Personal | Purple | Holidays, appointments |
-| Other | Grey | Everything else |
+| Deadline | Red | Submission deadlines, grant deadlines, revisions |
+| Milestone | Violet | Project milestones, chapter completions |
+| Meeting | Sky blue | General meetings, lab meetings |
+| Supervision | Blue | Supervisor, co-supervisor, or committee meetings |
+| Seminar | Teal | Departmental seminars, invited talks |
+| Workshop | Cyan | Hands-on workshops, methods training |
+| Course | Amber | Lecture series, taught modules |
+| Exam | Orange | Exams, assessments |
+| Defense / Viva | Red | PhD viva, mock defense, panel presentations |
+| Conference | Emerald | Conferences you attend or present at |
+| Travel | Lime | Travel days, field trips |
+| Focus Block | Indigo | Protected writing or deep-work time |
+| Social | Pink | Department socials, networking events |
+| Holiday / Leave | Green | Annual leave, public holidays |
+| Busy | Grey | Generic busy block |
+| Personal | Slate | Personal appointments, anything else |
 
 ## Views
 
