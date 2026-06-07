@@ -24,6 +24,10 @@ You can choose which sections appear:
 2. Under **Dashboard Widgets**, toggle any section on or off
 3. Changes take effect immediately
 
+## Reordering widgets
+
+Click **⠿ Rearrange widgets** (below the header) to enter rearrange mode. Widgets get a dashed outline and a grab handle — drag them between the left and right columns freely. Click **✓ Done** to exit rearrange mode.
+
 ## Tips
 
 - The Dashboard refreshes automatically when you switch back to it

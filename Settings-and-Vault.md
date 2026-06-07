@@ -65,7 +65,10 @@ Controls the writing area background in document-heavy views (plain, ruled, dot 
 Choose a preset background image (Mountains, Forest, Library, Study Desk, Space, Abstract), upload your own photo, or clear the background for a plain white header.
 
 ### Dashboard Widgets
-Toggle individual widgets on or off. Drag them in the Dashboard to reorder.
+Toggle individual widgets on or off. Click **⠿ Rearrange widgets** on the Dashboard to enter drag-and-drop mode.
+
+### Sidebar order
+Click **⠿ Rearrange** at the bottom of the sidebar to enter rearrange mode. Drag items to reorder them within their section. Click **✓ Done rearranging** to exit.
 
 ---
 

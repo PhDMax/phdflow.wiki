@@ -30,7 +30,7 @@
 
 1. **[Download the latest release](https://github.com/PhDMax/phdflow/releases/latest)**
 2. Run the installer — no setup wizard required
-3. (Optional) Set a login password in **Settings → App Lock**
+3. (Optional) Set a login password in **Settings → App → App Password**
 4. Start with the **Dashboard** for a quick orientation
 
 ---
