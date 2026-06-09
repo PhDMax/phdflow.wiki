@@ -8,23 +8,43 @@ Find funding opportunities, track your applications, and manage deadlines — al
 
 | Tab | What it does |
 |-----|-------------|
+| **✨ For You** | Personalised grant recommendations based on your profile (career stage, field, region) |
 | **My Grants** | Your personal application pipeline |
-| **Scan** | Browse and filter 58+ built-in grant opportunities |
-| **Databases** | Links to 20 real-world grant portals (Grants.gov, Horizon Europe, UKRI, etc.) |
+| **🔍 Search** | Live search across Grants.gov, NIH Reporter, NSF, EU CORDIS, and UKRI |
+| **🌐 Databases** | Links to 20 real-world grant portals |
 
 ---
 
-## Scan tab — finding grants
+## For You tab
 
-The Scan tab lets you browse a curated database of major funding opportunities.
+Grant recommendations matched to your research profile. Set up your profile in **Settings → Profile** (career stage, research field, institution region) to get the most relevant results.
 
-**Filters:**
+Results are grouped into **Perfect match**, **Strong match**, and **Worth exploring** tiers. Click **+ Track** on any result to add it to My Grants with all details pre-filled.
+
+---
+
+## Search tab — live grant search
+
+Search across five live funding databases simultaneously:
+
+- **Grants.gov** — US federal grants
+- **NIH Reporter** — NIH-funded research grants
+- **NSF Awards** — National Science Foundation
+- **EU CORDIS** — Horizon Europe and EU-funded projects
+- **UKRI** — UK Research and Innovation
+
+Type a keyword and press Enter. Results from all sources appear as they load. Click **+ Track** on any result to add it to your pipeline.
+
+---
+
+## For You / built-in database filters
+
+The For You tab and the built-in database both support:
+
 - **Career stage** — PhD Student, Masters, Postdoc, PI / Group Leader
 - **Region** — EU, UK, USA, Germany, France, Canada, Australia, Netherlands, Scandinavia, Japan, Switzerland, and more
 - **Field** — Life Sciences, Biomedical, STEM, Engineering, Computer Science, Humanities, Social Sciences, and more
 - **Search** — full-text search across grant names, funders, and descriptions
-
-Once you find something relevant, click **+ Track** to add it to your My Grants pipeline with all details pre-filled.
 
 ---
 
