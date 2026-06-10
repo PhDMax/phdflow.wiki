@@ -68,6 +68,8 @@ Connect an external calendar via its iCal subscription URL. Events sync automati
 
 Each feed appears as a separate entry; click **Sync** on any feed to refresh it manually.
 
+> Both `https://...ics` links and `webcal://`/`webcals://` subscription links work — paste whichever format your calendar provider gives you (e.g. Apple iCloud's "Public Calendar" link starts with `webcal://`).
+
 ## Tips
 
 - Add conference submission deadlines as **Deadline** events with the camera-ready and registration dates too
