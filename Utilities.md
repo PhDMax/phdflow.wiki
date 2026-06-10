@@ -26,6 +26,27 @@ Rotate all pages clockwise by 90°, 180°, or 270°. Useful for fixing scanned d
 ### Page Numbers
 Stamp page numbers onto every page. Choose position, starting number, and font size.
 
+### Page Manager
+Visually reorder, rotate, or delete pages. Drag thumbnails into a new order, rotate individual pages 90° at a time, and remove pages — then save the result as a new PDF.
+
+### Watermark
+Overlay a text or image watermark across every page. Choose opacity, rotation angle, and position (e.g. centered, diagonal).
+
+### Metadata
+View and edit a PDF's document properties — title, author, subject, and keywords.
+
+### Insert Blank Pages
+Add blank pages at any position in the document, in any standard page size (A4, Letter, etc.).
+
+### Crop
+Trim margins from every page by entering top/bottom/left/right values.
+
+### PDF ⇄ Images
+Export pages to PNG or JPEG image files, or build a new PDF from a set of images.
+
+### OCR — Make Searchable
+Recognizes text on each page and adds an invisible, selectable text layer on top — the page images themselves are unchanged. Runs fully offline (English only for now). Useful for making scanned documents searchable and copy-pasteable. Larger documents take longer; keep PhDFlow open while it runs.
+
 ---
 
 ## Citations
