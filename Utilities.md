@@ -47,6 +47,18 @@ Export pages to PNG or JPEG image files, or build a new PDF from a set of images
 ### OCR — Make Searchable
 Recognizes text on each page and adds an invisible, selectable text layer on top — the page images themselves are unchanged. Runs fully offline (English only for now). Useful for making scanned documents searchable and copy-pasteable. Larger documents take longer; keep PhDFlow open while it runs.
 
+### Sign
+Apply a real cryptographic signature (PAdES/PKCS#7) to a PDF using your own certificate — verifiable in any PDF reader, and legally meaningful if your certificate was issued by a trusted authority (e.g. your university or a national eID).
+
+1. Select the **Source PDF** to sign.
+2. Select **Your certificate** — a `.p12`/`.pfx` file containing your private key and certificate (e.g. exported from your university's eID or a CA-issued certificate). Only the file path is remembered between sessions; the password is never stored.
+3. Enter the **certificate password** and click **Verify** to check it's valid and see the signer name, issuer, and expiry date.
+4. Optionally fill in **Reason**, **Location**, and **Contact Info** — these are embedded in the signature metadata.
+5. Optionally enable **"Also add a visible 'Digitally signed by…' stamp"** to place a small info box on the first or last page.
+6. Click **Sign & Save…** and choose where to save the signed PDF.
+
+PhDFlow does not generate or manage self-signed certificates — bring your own from a trusted issuer.
+
 ---
 
 ## Citations
