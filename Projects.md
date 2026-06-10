@@ -10,6 +10,8 @@ Track your research projects from idea to completion — with work threads, stat
    - **Title** — a short name for the project
    - **Description** — what the project is about
    - **Status** — Planning / Active / On Hold / Completed / Archived
+   - **Colour** — a colour tag shown on the project's card and detail view
+   - **Icon** *(optional)* — pick an emoji icon for quicker visual scanning across your project list
    - **Start date** and **Target end date** (optional)
 4. Click **Save**
 

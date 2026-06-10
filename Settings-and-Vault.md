@@ -46,7 +46,7 @@ Change the password used to unlock PhDFlow at startup. Enter your current passwo
 ## 🎨 Personalize
 
 ### Accent Colour
-Six colour themes: **Indigo** (default), **Violet**, **Teal**, **Rose**, **Amber**, **Emerald**. The UI updates instantly.
+Six built-in themes — **Indigo** (default), **Violet**, **Teal**, **Rose**, **Amber**, **Emerald** — plus a **Custom** swatch that opens a full colour picker. Pick any colour and PhDFlow generates a matching set of shades automatically. The UI updates instantly.
 
 ### Font Family
 Four options:
@@ -58,11 +58,29 @@ Four options:
 | Monospace | Cascadia Code — technical / code-oriented |
 | Rounded | Trebuchet MS — friendlier feel |
 
+### Interface Density
+Choose how tightly content is packed:
+
+| Density | Best for |
+|---------|---------|
+| Compact | Fitting more on screen at once |
+| Comfortable | Default — balanced spacing |
+| Spacious | Roomier layout, larger touch targets |
+
 ### Page Style
 Controls the writing area background in document-heavy views (plain, ruled, dot grid, etc.).
 
 ### Dashboard Background
 Choose a preset background image (Mountains, Forest, Library, Study Desk, Space, Abstract), upload your own photo, or clear the background for a plain white header.
+
+### Sidebar Tools & Favorites
+Click **Customise →** to choose which tools appear in your sidebar. In that picker, click the ☆ star on any tool to pin it to a **⭐ Favorites** quick-access section at the top of the sidebar — handy for the tools you use every day.
+
+### Specialty Tool Packs
+Optional extra tools that only appear in your sidebar once enabled — e.g. **Lab Tools** ([[Lab-Tools]]), a set of wet-lab calculators. Toggle a pack on or off here at any time.
+
+### Research Area
+Tell PhDFlow what kind of research you do (Lab Sciences, Humanities, Social Sciences, CS & Engineering, or Other/General) and click **Apply suggested setup** to instantly configure a matching sidebar, dashboard widgets, unit converter category, and tool packs. This doesn't change your profile's research field — it's a one-time setup helper, and you can undo it immediately after applying or change anything individually afterwards.
 
 ### Dashboard Widgets
 Toggle individual widgets on or off. Click **⠿ Rearrange widgets** on the Dashboard to enter drag-and-drop mode.
