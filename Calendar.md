@@ -57,6 +57,8 @@ Use **← →** arrows to move between months or weeks. Click **Today** to retur
 
 Connect an external calendar via its iCal subscription URL. Events sync automatically and appear alongside your manually added events.
 
+Multi-day events (e.g. a 3-day conference or an overnight trip) appear on every day they span, with a `›` marker on continuation days and the full date range shown when you click the event.
+
 **Supported sources:** Google Calendar, Outlook / Office 365, Apple iCloud, Yahoo Calendar, Nextcloud, or any service that provides an `.ics` subscription link.
 
 ### Adding a calendar feed
