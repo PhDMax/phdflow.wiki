@@ -39,3 +39,9 @@
 ## Support
 
 Found a bug or have a feature idea? Use the **Feedback** tab inside the app or [open an issue](https://github.com/PhDMax/phdflow/issues).
+
+---
+
+## For Contributors
+
+See the [[Development]] page for how to run the app in dev mode, the Playwright test suite, and the Odysseus-powered dev agent CLI.

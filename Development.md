@@ -1,0 +1,113 @@
+# Development Guide
+
+This page covers the developer tooling added to PhDFlow for testing and AI-assisted development.
+
+---
+
+## Running the App
+
+```bash
+npm start          # production mode
+npm run dev        # with Node.js inspector (--inspect)
+```
+
+---
+
+## Tests (Playwright)
+
+PhDFlow has an end-to-end test suite powered by [Playwright](https://playwright.dev/), testing the Electron app directly.
+
+```bash
+npm test
+```
+
+Tests live in `tests/`. The shared launch helper (`tests/helpers/launch.js`) spins up the app against a temporary userData directory with a pre-seeded auth file, so tests never touch your real data.
+
+**Current coverage** (`tests/smoke.spec.js`):
+
+- App launches and shows login screen
+- Login with test password
+- Profile name loaded correctly
+- Navigation to Dashboard, Projects, Library, Todos, Notes
+- Global search opens and closes (Ctrl+K)
+
+**Adding a new test file:**
+
+```js
+// tests/my-feature.spec.js
+const { test, expect } = require('@playwright/test')
+const { launchApp, login, closeApp } = require('./helpers/launch')
+
+test.describe.configure({ mode: 'serial' })
+
+test.describe('my feature', () => {
+  let electronApp, page
+
+  test.beforeAll(async () => {
+    electronApp = await launchApp()
+    page = await electronApp.firstWindow()
+    await page.waitForLoadState('domcontentloaded')
+    // login() skips the login screen — remove it if you want to test auth itself
+    await login(page)
+  })
+
+  test.afterAll(async () => { await closeApp(electronApp) })
+
+  test('does something', async () => {
+    await page.click('#nav-todos')
+    await expect(page.locator('#view-content')).toBeVisible()
+  })
+})
+```
+
+---
+
+## Dev Agents (Odysseus-powered)
+
+PhDFlow ships a multi-agent CLI that uses the built-in Odysseus AI engine to assist with development. **Odysseus must be running** — open PhDFlow and wait for the green dot in the sidebar.
+
+```bash
+npm run agents -- <workflow> <input>
+# or directly:
+python agents\phdflow_agents.py <workflow> <input>
+```
+
+### Workflows
+
+| Workflow | Agents | Use it for |
+|---|---|---|
+| `brainstorm <topic>` | PhD User → PM → Developer | Ideating and scoping new features |
+| `investigate <error>` | Bug Hunter → Developer | Diagnosing bugs and planning fixes |
+| `test-gen <feature>` | PM → QA Tester | Generating Playwright test stubs |
+| `review <change>` | Developer → Bug Hunter → QA Tester | Reviewing code before committing |
+
+### Examples
+
+```bash
+# Feature brainstorm
+npm run agents -- brainstorm "smarter deadline reminders in todos"
+
+# Bug investigation
+npm run agents -- investigate "app freezes when importing a 50-page PDF"
+
+# Generate test stubs
+npm run agents -- test-gen "create a project and add a milestone"
+
+# Review a change (three input modes)
+npm run agents -- review "added collapsible sections to projects view"
+git diff HEAD | python agents\phdflow_agents.py review
+python agents\phdflow_agents.py review --file my.diff
+```
+
+Session outputs are saved as markdown to `agents/sessions/` (git-ignored).
+
+---
+
+## Building a Release
+
+```bash
+npm run build:css   # regenerate Tailwind CSS
+npm run build       # build .exe via electron-builder → dist/
+```
+
+See [Releases](https://github.com/PhDMax/phdflow/releases) for the published installers.
