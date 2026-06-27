@@ -64,7 +64,7 @@ test.describe('my feature', () => {
 
 ## Dev Agents (Ollama-powered, fully local)
 
-PhDFlow ships a multi-agent CLI that runs entirely locally via [Ollama](https://ollama.com). No API key, no internet connection, no paid service required.
+PhDFlow ships a multi-agent CLI powered by [Ollama](https://ollama.com). Everything runs on your machine — no API key, no internet connection, no paid service.
 
 ### Setup (one-time)
 
@@ -73,42 +73,65 @@ PhDFlow ships a multi-agent CLI that runs entirely locally via [Ollama](https://
    ```bash
    ollama pull qwen2.5-coder:7b
    ```
-   This downloads ~4.7 GB once and caches it locally.
-3. Ollama starts automatically in the background — no manual `serve` needed.
+   Downloads ~4.7 GB once and caches it locally. Ollama auto-starts in the background after that.
 
-### Running agents
+### The cast
 
-```bash
-npm run agents -- <workflow> <input>
-# or directly:
-python agents\phdflow_agents.py <workflow> <input>
-```
+Seven agents in two groups:
+
+**Pipeline agents** — run automatically in sequence inside each workflow:
+
+| Agent | Role |
+|---|---|
+| Researcher (Alex) | PhD student voice — grounds feedback in concrete daily workflows |
+| Product Manager (Sam) | Turns user pain into structured specs |
+| Sr. Engineer (Jordan) | Feasibility, IPC architecture, effort estimates |
+| QA Engineer (Riley) | Playwright test stubs, risk-prioritised |
+| Security Engineer (Morgan) | IPC boundary analysis, root cause, exploitability |
+
+**Discussion agents** — talk directly with you:
+
+| Agent | Role |
+|---|---|
+| CTO (Dr. Victoria Marsh) | Tech strategy, build-vs-integrate decisions, architectural trade-offs |
+| Principal Engineer (Noa Peretz) | Concrete system design, IPC patterns, implementation pitfalls |
+
+Every agent has an enforced output structure so responses are consistent and skimmable (e.g. the Sr. Engineer always produces ASSESSMENT / ARCHITECTURE / CODE QUALITY / GAPS / EFFORT; the Security Engineer always produces SYMPTOM / ROOT CAUSE / WHY IT HAPPENS / EXPLOITABILITY / FIX / VERIFY).
 
 ### Workflows
 
-| Workflow | Agents | Use it for |
+**Pipeline workflows** — automated chains, no interaction needed:
+
+| Workflow | Chain | Use it for |
 |---|---|---|
-| `brainstorm <topic>` | PhD User → PM → Developer | Ideating and scoping new features |
-| `investigate <error>` | Bug Hunter → Developer | Diagnosing bugs and planning fixes |
-| `test-gen <feature>` | PM → QA Tester | Generating Playwright test stubs |
-| `review <change>` | Developer → Bug Hunter → QA Tester | Reviewing code before committing |
+| `brainstorm <topic>` | Researcher → PM → Sr. Engineer | Ideating and scoping a feature |
+| `investigate <error>` | Security Eng → Sr. Engineer | Diagnosing a bug and planning the fix |
+| `test-gen <feature>` | PM → QA Engineer | Generating Playwright test stubs |
+| `review <change>` | Sr. Engineer → Security Eng → QA Engineer | Pre-commit code review |
+
+**Discussion workflows** — you drive the conversation:
+
+| Workflow | Panel | Use it for |
+|---|---|---|
+| `discuss <topic>` | CTO + Principal Engineer | One-shot strategic + technical panel |
+| `discuss --chat <topic>` | CTO + Principal Engineer | Interactive back-and-forth; type follow-ups after each round, Enter or `done` to finish |
 
 ### Examples
 
 ```bash
-# Feature brainstorm
-npm run agents -- brainstorm "smarter deadline reminders in todos"
-
-# Bug investigation
-npm run agents -- investigate "app freezes when importing a 50-page PDF"
-
-# Generate test stubs
-npm run agents -- test-gen "create a project and add a milestone"
-
-# Review a change (three input modes)
-npm run agents -- review "added collapsible sections to projects view"
+# Pipeline
+python agents\phdflow_agents.py brainstorm "smarter deadline reminders in todos"
+python agents\phdflow_agents.py investigate "app freezes when importing a 50-page PDF"
+python agents\phdflow_agents.py test-gen "create a project and add a milestone"
+python agents\phdflow_agents.py review "added collapsible sections to projects view"
 git diff HEAD | python agents\phdflow_agents.py review
 python agents\phdflow_agents.py review --file my.diff
+
+# Discussion (one-shot)
+python agents\phdflow_agents.py discuss "should we add a plugin system?"
+
+# Discussion (interactive)
+python agents\phdflow_agents.py discuss --chat "how should we handle app updates?"
 ```
 
 Session outputs are saved as markdown to `agents/sessions/` (git-ignored).
@@ -124,9 +147,9 @@ The CLI is intentionally conservative with GPU resources:
 | `num_predict` | 600 | Caps each agent's output; prevents runaway generation |
 | `MAX_DIFF_CHARS` | 6 000 | Keeps diffs within the context window with headroom for history |
 
-Do not raise `num_gpu` beyond what Ollama's own memory estimator reports as safe — the CLI enforces the value Ollama computed, not a user override.
+Do not raise `num_gpu` beyond what Ollama's own memory estimator reports as safe — the CLI uses the value Ollama computed, not a user override.
 
-> **Performance:** ~26 tok/s on an RTX 4050 Laptop GPU with safe settings. Each agent call takes roughly 20–40 seconds; the `review` workflow (3 agents) completes in about 2 minutes.
+> **Performance:** ~26 tok/s on an RTX 4050 Laptop GPU. Each agent call takes roughly 20–40 seconds; the `review` and `discuss` workflows (3 agents each) complete in about 2 minutes.
 
 ---
 
