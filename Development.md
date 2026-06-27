@@ -113,7 +113,20 @@ python agents\phdflow_agents.py review --file my.diff
 
 Session outputs are saved as markdown to `agents/sessions/` (git-ignored).
 
-> **Performance note:** The `qwen2.5-coder:7b` model runs GPU-accelerated when a compatible GPU is present. Each agent call typically takes 30–90 seconds. The `review` workflow (3 agents) takes ~3–5 minutes total.
+### Hardware limits
+
+The CLI is intentionally conservative with GPU resources:
+
+| Option | Value | Reason |
+|---|---|---|
+| `num_gpu` | 25 | Safe layer count for RTX 4050 6 GB — keeps ≥1 GiB VRAM free |
+| `num_ctx` | 4096 | Bounds the KV cache; prevents VRAM creep on long inputs |
+| `num_predict` | 600 | Caps each agent's output; prevents runaway generation |
+| `MAX_DIFF_CHARS` | 6 000 | Keeps diffs within the context window with headroom for history |
+
+Do not raise `num_gpu` beyond what Ollama's own memory estimator reports as safe — the CLI enforces the value Ollama computed, not a user override.
+
+> **Performance:** ~26 tok/s on an RTX 4050 Laptop GPU with safe settings. Each agent call takes roughly 20–40 seconds; the `review` workflow (3 agents) completes in about 2 minutes.
 
 ---
 
