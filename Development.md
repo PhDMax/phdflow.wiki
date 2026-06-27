@@ -116,6 +116,47 @@ Every agent has an enforced output structure so responses are consistent and ski
 | `discuss <topic>` | CTO + Principal Engineer | One-shot strategic + technical panel |
 | `discuss --chat <topic>` | CTO + Principal Engineer | Interactive back-and-forth; type follow-ups after each round, Enter or `done` to finish |
 
+**Implementation workflow** — agents write code into a sandboxed workspace:
+
+| Workflow | Chain | Use it for |
+|---|---|---|
+| `implement <task>` | Sr. Engineer → Security Eng → workspace | Propose, review, and apply code changes automatically |
+| `implement --file <src> <task>` | Same, with source file injected into context | When the target file needs to be in scope for the implementation |
+
+The implement workflow does the following:
+1. Sr. Engineer (Jordan) proposes code changes using `### CODE CHANGE` blocks — each includes the target file path, a description, and the complete new function or section.
+2. Security Engineer (Morgan) reviews every proposed change and produces a `VERDICT: SAFE` or `VERDICT: UNSAFE`.
+3. If safe, changes are written to the agent workspace (`phdflow-agent-ws/`) and committed on the `agent-workspace` branch with the proposing/reviewing agent names in the commit message.
+4. If unsafe, changes are logged to the feed for your review but **not** applied.
+
+Every session (all workflows) appends a structured summary to `agents/AGENT_FEED.md` so you can check what the agents have been doing between sessions.
+
+### Agent workspace
+
+The implementation workflow uses a git worktree — a separate checkout of the repo on a dedicated branch — so agent code changes are always isolated from `master`.
+
+**Setup (one-time):**
+```bash
+git worktree add ..\phdflow-agent-ws agent-workspace
+```
+
+**Reviewing and cherry-picking agent work:**
+```bash
+# See agent commits
+git -C C:\phdflow-agent-ws log --oneline
+
+# Full diff between what agents changed and master
+git -C C:\phdflow-agent-ws diff master..agent-workspace
+
+# Bring a specific agent commit into master
+git cherry-pick <hash>
+
+# Reset the workspace if you want to discard all agent changes
+git -C C:\phdflow-agent-ws reset --hard master
+```
+
+`agents/AGENT_FEED.md` — a running log (git-ignored, local only) — records every session's agent summaries, proposed code changes, workspace commit hashes, and verdicts. Read it between sessions to understand what has been proposed or applied.
+
 ### Examples
 
 ```bash
@@ -132,6 +173,10 @@ python agents\phdflow_agents.py discuss "should we add a plugin system?"
 
 # Discussion (interactive)
 python agents\phdflow_agents.py discuss --chat "how should we handle app updates?"
+
+# Implementation (agents write code to the workspace)
+python agents\phdflow_agents.py implement "add clear-all button to the todos view"
+python agents\phdflow_agents.py implement --file src/views/todos.js "add clear-all button"
 ```
 
 Session outputs are saved as markdown to `agents/sessions/` (git-ignored).
