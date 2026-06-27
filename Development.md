@@ -62,9 +62,21 @@ test.describe('my feature', () => {
 
 ---
 
-## Dev Agents (Odysseus-powered)
+## Dev Agents (Ollama-powered, fully local)
 
-PhDFlow ships a multi-agent CLI that uses the built-in Odysseus AI engine to assist with development. **Odysseus must be running** — open PhDFlow and wait for the green dot in the sidebar.
+PhDFlow ships a multi-agent CLI that runs entirely locally via [Ollama](https://ollama.com). No API key, no internet connection, no paid service required.
+
+### Setup (one-time)
+
+1. **Install Ollama** — download from [ollama.com](https://ollama.com) and run the installer.
+2. **Pull the model:**
+   ```bash
+   ollama pull qwen2.5-coder:7b
+   ```
+   This downloads ~4.7 GB once and caches it locally.
+3. Ollama starts automatically in the background — no manual `serve` needed.
+
+### Running agents
 
 ```bash
 npm run agents -- <workflow> <input>
@@ -100,6 +112,8 @@ python agents\phdflow_agents.py review --file my.diff
 ```
 
 Session outputs are saved as markdown to `agents/sessions/` (git-ignored).
+
+> **Performance note:** The `qwen2.5-coder:7b` model runs GPU-accelerated when a compatible GPU is present. Each agent call typically takes 30–90 seconds. The `review` workflow (3 agents) takes ~3–5 minutes total.
 
 ---
 
