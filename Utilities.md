@@ -103,15 +103,40 @@ Convert between common scientific units across multiple categories.
 
 ---
 
-## R Assistant
+## Stats Assistant
 
-A guided wizard that recommends the right statistical test for your data and provides complete, ready-to-run R code.
+A chat-based statistician ("Dr. Stats") that helps researchers choose the right test, plan sample sizes, and run power analyses. Three tabs: **Chat**, **Test Selector**, and **Power**.
 
-### How it works
+### 💬 Chat tab
 
-1. Answer a sequence of questions about your data and research question
-2. The assistant narrows down to the appropriate test
-3. A full R code snippet appears — copy and paste it into RStudio or any R environment
+Talk to Dr. Stats as you would a consulting statistician. Describe your study design, and the assistant will ask clarifying questions to determine your outcome type, number of groups, whether measurements are paired, expected effect size, desired α and power — then recommend the appropriate test, calculate the required sample size, explain assumptions, and provide ready-to-run code.
+
+Requires an Odysseus API key (Settings → AI/Odysseus). A static help message is shown when Odysseus is unavailable.
+
+### 📊 Test Selector tab
+
+A manual decision tree for users who prefer to browse. Answer a short sequence of questions and receive the matching test with a full code template.
+
+### ⚡ Power tab
+
+A G*Power-style calculator built into the app — no external software needed.
+
+**Supported tests**
+
+| Test | Solve for |
+|------|-----------|
+| Independent-samples t-test | N per group, Power, or Cohen's d |
+| One-sample / paired t-test | N, Power, or Cohen's d |
+| One-way ANOVA | N per group, Power, or Cohen's f |
+| Pearson / Spearman correlation | N, Power, or r |
+| Chi-squared (contingency / GoF) | N, Power, or Cohen's w |
+| Multiple regression | N, Power, or Cohen's f² |
+
+Set **α** (0.001–0.10), **Power** target (0.70–0.99), and the known parameters; the calculator solves for the missing value.
+
+### Language support
+
+Code outputs are available in **R** (base + tidyverse), **Python** (scipy / pingouin / statsmodels / sklearn), and **SPSS** syntax. Switch with the language toggle above the code panel.
 
 ### Supported analyses
 
@@ -121,8 +146,6 @@ A guided wizard that recommends the right statistical test for your data and pro
 | Relationships | Pearson correlation, Spearman correlation, Linear regression, Logistic regression, Poisson regression, Multiple regression |
 | Categorical | Chi-squared test of independence, Chi-squared goodness of fit, Fisher's exact test, Cohen's Kappa |
 | Other | Shapiro-Wilk normality test, Cox proportional hazards (survival), PCA (dimensionality reduction), Linear mixed-effects model (lme4) |
-
-Each result includes the R code with placeholder comments, normality checks where appropriate, and effect size calculations.
 
 ---
 

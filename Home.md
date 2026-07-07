@@ -18,7 +18,7 @@
 | [[Calendar]] | Conference deadlines, meetings, and events |
 | [[To-Do-List]] | Focused task management |
 | [[Contacts]] | Academic contact book |
-| [[Utilities]] | PDF Tools, Citations (word count + DOI formatter), Unit Converter, R Assistant |
+| [[Utilities]] | PDF Tools, Citations (word count + DOI formatter), Unit Converter, Stats Assistant (chat + power calculator, R/Python/SPSS) |
 | [[Lab-Tools]] | Optional pack: dilution, molar mass, and solution-prep calculators (Settings → Personalize → Specialty Tool Packs) |
 | [[Literature-Feed]] | Daily paper feed from arXiv and OpenAlex |
 | [[Grant-Scan]] | Discover 58+ funding opportunities, scan by region and field, track applications |
